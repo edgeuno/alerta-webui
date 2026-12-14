@@ -40,7 +40,7 @@
     "vue-i18n": "^8.26.7",
     "vue-object-merge": "^0.1.8",
     "vue-property-decorator": "^7.3.0",
-    "vue-router": "^3.5.3",
+    "vue-router": "^3.6.5",
     "vuetify": "^1.5.24",
     "vuex": "^3.6.2",
     "vuex-router-sync": "^5.0.0"
