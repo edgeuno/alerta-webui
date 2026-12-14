@@ -31,7 +31,7 @@
     "acorn-dynamic-import": "^4.0.0",
     "axios": "^0.21.2",
     "export-to-csv": "^0.2.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "moment": "^2.29.1",
     "typescript-eslint-parser": "^22.0.0",
     "vue": "^2.6.14",
